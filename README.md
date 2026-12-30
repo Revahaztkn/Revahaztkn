@@ -19,7 +19,7 @@ I build WhatsApp assistants, n8n workflows, management panels and websites that 
 
 ## Tools I work with
 
-**Automation and AI:** n8n, Make, Zapier, WhatsApp Business API, OpenAI API, Claude API, Telegram bots  
+**Automation and AI:** n8n, WhatsApp Business API, OpenAI API, Claude API, Telegram bots  
 **Development:** Next.js, TypeScript, JavaScript, Python, FastAPI, PHP, SQL  
 **Security and IT:** Kali Linux, Wireshark, Nmap, Active Directory, Windows Server, Linux
 
