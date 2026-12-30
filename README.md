@@ -1,40 +1,34 @@
-<h1 align="center">Hi 👋, I'm Revaha Oztekin</h1>
-<h3 align="center">A passionate Cyber Security Analyst from Turkey</h3>
+# Hi, I'm Revaha Öztekin 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=revahaztkn&label=Profile%20views&color=0e75b6&style=flat" alt="revahaztkn" /> </p>
+**AI automation and chatbot developer from Istanbul, with a background in IT support and cybersecurity.**
 
-# 💻 Languages and Tools:
+I build WhatsApp assistants, n8n workflows, management panels and websites that people use in their daily work.
 
-![Kali](https://img.shields.io/badge/Kali-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Arch](https://img.shields.io/badge/Arch%20Linux-1793D1?logo=arch-linux&logoColor=fff&style=for-the-badge)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
-![Blogger](https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+🟢 **Open to remote contract work** · [Portfolio](https://revahaztkn.github.io) · [LinkedIn](https://www.linkedin.com/in/revaztkn/) · [Email](mailto:revahaoztekin@gmail.com)
 
+## What I have built
 
-- 📝 I regularly write articles on [www.revahaoztekin.com](www.revahaoztekin.com)
-- 💬 Ask me about **Information Security**
-- 📫 How to reach me **revahaoztekin@gmail.com**
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **WhatsApp assistant and panel** (client work, private code) | Answers questions and books appointments for a beauty center. The center uses the panel to manage customers and payments. | Next.js, Prisma, WhatsApp Business API |
+| **Remote desktop app** (private code) | Windows app with live screen sharing, file transfer and chat. | Rust, Tauri, React, WebRTC |
+| [**Pikselik**](https://github.com/Revahaztkn/pikselik) · [try it](https://revahaztkn.github.io/pikselik/) | Live datamosh effects for camera, video and photos. Everything runs in the browser. | TypeScript |
+| [**NovaTech support bot**](https://github.com/Revahaztkn/novatech-customer-support) | Demo customer support workflow that answers questions and opens and tracks tickets. | n8n, JavaScript |
+| [**Reva Video Downloader**](https://github.com/Revahaztkn/reva-video-downloader) | Browser extension for Windows that saves videos as compatible MP4 files. | JavaScript |
+| [**IT-ToolBox**](https://github.com/Revahaztkn/IT-ToolBox) | 51 tools for system maintenance, network and security checks in one menu. | Batch |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/revaha özteki̇n" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="revaha özteki̇n" height="30" width="40" /></a>
-</p>
+## Tools I work with
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=revahaztkn&show_icons=true&locale=en&layout=compact" alt="revahaztkn" /></p>
+**Automation and AI:** n8n, Make, Zapier, WhatsApp Business API, OpenAI API, Claude API, Telegram bots  
+**Development:** Next.js, TypeScript, JavaScript, Python, FastAPI, PHP, SQL  
+**Security and IT:** Kali Linux, Wireshark, Nmap, Active Directory, Windows Server, Linux
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=revahaztkn&show_icons=true&locale=en" alt="revahaztkn" /></p>
+## Background
 
+- Associate degree in Information Security Technology, Istanbul Bilgi University
+- Technical support at Teleperformance (Huawei project), 40+ requests a day with 90% customer satisfaction
+- Cybersecurity internship with penetration testing at Ölçsan Teknoloji
+
+---
+
+🇹🇷 İstanbul'dayım. WhatsApp botu, otomasyon, web sitesi ve yönetim paneli geliştiriyorum. Çalışmalarım: [revahaztkn.github.io](https://revahaztkn.github.io)
